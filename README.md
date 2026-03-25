@@ -28,7 +28,7 @@
 - 📁 Projects include: Live_Weather_Dashboard 
 - 📫 Reach me: **abhishekgadilkar@gmail.com**
 - 🔗 [LinkedIn](https://www.linkedin.com/in/abhishek-gadilkar-86b629256)
-- 🔗 [Portfolio].(https://69bae3059407d12fdbb6d344--portfolioabhishekgadilkar.netlify.app).
+- 🔗 [Portfolio](https://69bae3059407d12fdbb6d344--portfolioabhishekgadilkar.netlify.app).
 
 ---
 
